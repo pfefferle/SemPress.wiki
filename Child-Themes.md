@@ -6,4 +6,6 @@ Please add your child themes in alphabetical order:
 
 Example:
 
-`* [Index](http://cmx.org.uk/indextheme/) by [Phil Julian](http://cmx.org.uk/)`
+```Markdown
+* [SemPress](https://notiz.blog/projects/sempress) by [Matthias Pfefferle](https://pfefferle.org/)`
+```
